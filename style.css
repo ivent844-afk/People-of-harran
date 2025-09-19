@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cambo&display=swap');
+
+body{
+    background-image: url(wall\ dl1\ 2.jpg);
+    background-position: center;
+    background-repeat: no-repeat ;
+    background-size: cover;
+     background-attachment: fixed;
+     font-family: "Cambo", serif;
+     margin: 0;
+     padding: 0;
+}
+
+header {
+    background: linear-gradient(to right, #190700, #9c7200, #FF6A00, #FFB732);
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center; 
+}
+.navul {
+    display: flex;
+    align-items: center;
+list-style: none;
+}
+
+.nava {
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+    margin-right: 50px;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+h1 {
+    margin-left :50px ;
+    color: white;
+}
+
+ main {
+    min-height: 76vh;
+    
+ }
+
+footer {
+    background: linear-gradient(to right, #000000, #3C1E00, #000000 );
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    color: #ffffff;
+}
+
+.logof {
+    display: flex;
+    align-items: center; 
+}
+
+.icons {
+      display: flex;
+      align-items: center; 
+}
